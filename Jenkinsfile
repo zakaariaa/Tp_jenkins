@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Clonage') {
             steps {
-                git credentialsId: 'github-token', url: 'https://github.com/zakaariaa/Tp_jenkins.git'
+                git branch: 'main', credentialsId: 'github-token', url: 'https://github.com/zakaariaa/Tp_jenkins.git'
             }
         }
         stage('Setup') {
